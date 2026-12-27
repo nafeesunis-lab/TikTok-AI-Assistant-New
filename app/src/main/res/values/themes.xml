@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TikTokAIAssistant" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#D81B4C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FFD9E1</item>
+        <item name="colorOnPrimaryContainer">#40000F</item>
+        <item name="colorSecondary">#00838F</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#B2EBF2</item>
+        <item name="colorOnSecondaryContainer">#00232A</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
