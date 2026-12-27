@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TikTok AI Assistant</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_caption">Caption</string>
+    <string name="nav_hashtags">Hashtags</string>
+    <string name="nav_ideas">Ideas</string>
+    <string name="nav_settings">Settings</string>
+</resources>
